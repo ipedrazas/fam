@@ -42,17 +42,17 @@ export const luma = {
  */
 export const featuredEvent = {
   /** Which AIM this is. This is the first one. */
-  number: 3,
-  title: 'Chat AI',
+  number: 4,
+  title: 'A XmasI',
   /** ISO 8601, local time. */
-  start: '2026-11-19T18:30:00+01:00',
+  start: '2026-12-17T18:30:00',
   doors: '18:30',
   ends: '21:00',
   venue: 'kollectiv',
   venueAddress: '69 The Old High St, Folkestone CT20 1RN',
   cost: 'Free',
   lumaEventUrl: 'https://luma.com/f6298pbr',
-  lumaEventId: 'evt-zljMvwDuzk24Ghy',
+  lumaEventId: 'evt-YJAcPuJP4BWe1l6',
 } as const;
 
 /**
